@@ -57,10 +57,10 @@
 #define GPS_CONFIG_ENABLE 1   // 1 = configurar el GPS al arrancar; 0 = desactivar (si hay problemas con GPIO12)
 
 // ─── Configuración ───────────────────────────────────────────
-#define DEVICE_ID 100
+#define DEVICE_ID 200
 #define HDOP_MAX 3.0f
-#define INTERVAL_MOVING 5000UL
-#define INTERVAL_STATIC 5000UL
+#define INTERVAL_MOVING 8000UL
+#define INTERVAL_STATIC 15000UL
 #define SPEED_THRESHOLD 2.0f
 #define GPS_MAX_AGE_MS 4000   // el fix debe ser reciente
 

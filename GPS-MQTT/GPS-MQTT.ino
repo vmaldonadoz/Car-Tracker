@@ -42,7 +42,7 @@
 #include <Update.h>
 
 // ─── Versión de firmware ────────────────────────────────────────
-#define FIRMWARE_VERSION "2.9"
+#define FIRMWARE_VERSION "2.10"
 
 // ─── OTA automático al arrancar ─────────────────────────────────
 // URL de un JSON estático con la versión disponible. Formato:
@@ -1893,7 +1893,7 @@ void setup() {
   // ── CONFIGURA EL DEVICE ID (solo si quieres un número corto) ─
   // Descomenta UNA SOLA VEZ en cada dispositivo y luego vuelve a
   // comentarlo antes de compilar la próxima OTA:
-  saveDeviceId(1);  // ← dispositivo 1
+  saveDeviceId(3);  // ← dispositivo 1
   // saveDeviceId(3);  // ← dispositivo 2
 
   // ── Iniciar SerialAT ─────────────────────────────────────────
